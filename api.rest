@@ -1,0 +1,113 @@
+POST http://localhost:3000/api/user
+Content-Type: application/json
+
+{
+    "email" : "Baurel1@gmail.com",
+    "famillyName" : "Baurel",
+    "givenName" : "Kouakou"
+
+}
+
+#####
+
+POST http://localhost:3000/api/companies
+Content-Type: application/json
+
+{
+    "email" : "campbellmiha979@gmail.com",
+    "companyName" : "Bit entreprise SARL"
+
+}
+
+#####
+
+GET http://localhost:3000/api/companies?email=campbellmiha979@gmail.com
+
+####
+DELETE http://localhost:3000/api/companies
+Content-Type: application/json
+
+{
+    "id" : "cmg5o1ey90004ucfk6u1k1jj7"
+}
+
+####
+
+PATCH http://localhost:3000/api/companies
+Content-Type: application/json
+
+{
+    "id" : "cmg5b6yi70001ucyk7g3fw25e",
+    "creatorEmail" : "campbellmiha979@gmail.com" ,
+    "employeeEmail" : "devops@gmail.com",
+    "action" : "ADD"
+}
+
+#####
+GET http://localhost:3000/api/employee?companyId=cmg5o2kzh0005ucfk48710m6r
+
+
+#####
+POST http://localhost:3000/api/rooms
+Content-Type: application/json
+
+{
+    "action" : "SAVE_DATA",
+    "name" : "room1",
+    "capacity" : 4,
+    "description": "ok1m",
+    "companyId" : "cmg5o2kzh0005ucfk48710m6r"
+
+}
+
+######
+
+POST http://localhost:3000/api/rooms
+Content-Type: application/json
+
+{
+    "action" : "SAVE_IMAGE",
+    "imageUrl": "image.jpg",
+    "roomId" : "cmg6909t90000ucoks3g326a6"
+
+}
+
+#####
+
+POST http://localhost:3000/api/reservations
+Content-Type: application/json
+
+{
+    "email": "d.wolfwood1@gmail.com",
+    "roomId": "cmg7nqion0000uc7ouynzignc",
+    "reservationDate": "01/10/2025",
+    "timeSlots": [
+        "13:00 - 14:30",
+        "22:00 - 22:30"
+    ]
+}
+
+######
+POST http://localhost:3000/api/disponibilities
+Content-Type: application/json
+
+{
+    "roomId": "cmg7nqion0000uc7ouynzignc",
+    "reservationDate": "01/10/2025"
+}
+
+
+#####
+GET http://localhost:3000/api/reservations?email=campbellmiha979@gmail.com
+
+
+#####
+DELETE http://localhost:3000/api/reservations
+Content-Type: application/json
+
+{
+    "id": "cmg7xq5np0002uc1w28l1tyvr"
+}
+
+#####
+DELETE http://localhost:3000/api/cleanupReservations
