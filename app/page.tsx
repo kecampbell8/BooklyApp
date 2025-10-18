@@ -61,7 +61,7 @@ export default function Home() {
       </div>
 
       <footer className="text-center items-center bg-base-200 text-base-content mt-20 py-5 px-10">
-        <h1>BookLy | Bit &copy; 2025 - Tous droits réservé</h1>
+        <h1>BookLy | BitCode &copy; 2025 - Tous droits réservé</h1>
       </footer>
     </div>
   );
